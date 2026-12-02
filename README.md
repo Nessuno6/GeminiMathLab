@@ -1,4 +1,4 @@
-# Gemini Math Lab
+﻿# Gemini Math Lab
 
 A handwriting notebook for maths on Android, in the style of Samsung Notes. Write with the S Pen or
 your finger, and the app reads your handwriting and solves it step by step, on the device.
@@ -18,7 +18,7 @@ The app updates itself from this repository's releases. Once a day, when it open
 newer release, shows what changed and asks before downloading. The first time, Android asks you to
 allow Gemini Math Lab to install apps; turn it on, go back and tap **Update** again.
 
-To check now, or to turn the daily check off: **Settings › About › Updates**. An update installs over
+To check now, or to turn the daily check off: **Settings â€º About â€º Updates**. An update installs over
 the app and keeps your notes.
 
 ## Features
@@ -62,7 +62,7 @@ the app and keeps your notes.
 
 **Assistant (optional, your own key)**
 - The AI assistant button at the end of the toolbar answers questions about the open page using Claude or
-  Gemini. Add your API key in **Settings › AI assistant**; keys are stored encrypted on the device and sent
+  Gemini. Add your API key in **Settings â€º AI assistant**; keys are stored encrypted on the device and sent
   only to that provider. Each question sends a picture of the page.
 
 ## Privacy
@@ -120,3 +120,8 @@ Settings apps; they are not licensed by this project. See
 
 Samsung, Galaxy, One UI and Samsung Notes are trademarks of Samsung Electronics Co., Ltd. This project
 is not affiliated with or endorsed by Samsung.
+
+## Contributors
+
+- **IlDea** ([@Nessuno6](https://github.com/Nessuno6))
+- **Antigravity** (AI coding assistant)
